@@ -1,0 +1,78 @@
+{
+ "apk": {
+  "name": "Border Watch BD (Android)",
+  "description": "Report and view border information from your phone.",
+  "version": "1.0.0",
+  "size": "25 MB",
+  "android": "6.0+",
+  "file": "downloads/app.apk"
+ },
+ "videos": [
+  {
+   "title": "Sample video 1 (replace the YouTube ID)",
+   "youtube": "YOUTUBE_VIDEO_ID"
+  },
+  {
+   "title": "Sample uploaded video (put file in downloads/)",
+   "file": "downloads/video1.mp4"
+  }
+ ],
+ "news": [
+  {
+   "title": "Bangladesh–India border: 34 killed by BSF in 2025, the highest in five years",
+   "summary": "Ain o Salish Kendra's annual count shows deaths from firing and alleged torture rising since 2021, despite repeated zero-death pledges.",
+   "date": "2026-12-08",
+   "border": "india",
+   "link": "article.html?id=bd-india-border-killings-2025"
+  },
+  {
+   "title": "2026 on the Bangladesh–India border: a log of reported shootings",
+   "summary": "From Lalmonirhat to Brahmanbaria and Thakurgaon, a dated list of incidents reported by BGB and the press, with BSF's position where available.",
+   "date": "2026-12-07",
+   "border": "india",
+   "link": "article.html?id=bd-india-2026-incident-log"
+  },
+  {
+   "title": "What India's BSF says: self-defence, smugglers and non-lethal weapons",
+   "summary": "The Indian side's argument, including claims of attacks on its personnel, and why Bangladeshi officials and rights groups reject it.",
+   "date": "2026-12-06",
+   "border": "india",
+   "link": "article.html?id=bsf-position-self-defence"
+  },
+  {
+   "title": "Felani Khatun and the long wait for accountability",
+   "summary": "From Human Rights Watch's 2010 'Trigger Happy' report to the acquittals in the Felani case, how impunity became the central complaint.",
+   "date": "2026-12-05",
+   "border": "india",
+   "link": "article.html?id=felani-and-impunity"
+  },
+  {
+   "title": "Myanmar–Bangladesh border: from junta shelling to Arakan Army control",
+   "summary": "How the 271 km frontier changed after December 2024, and the civilian casualties recorded since fighting reached Bandarban and Teknaf.",
+   "date": "2026-12-08",
+   "border": "myanmar",
+   "link": "article.html?id=myanmar-border-after-arakan-army"
+  },
+  {
+   "title": "Naf River: hundreds of fishermen abducted since the Arakan Army took the bank",
+   "summary": "Official and press figures on abductions, returns and the families waiting on Shah Porir Dwip and Teknaf.",
+   "date": "2026-12-07",
+   "border": "myanmar",
+   "link": "article.html?id=naf-river-fishermen-abductions"
+  },
+  {
+   "title": "Landmines on the zero line: three killed at Naikhongchhari",
+   "summary": "What is known about the 24 May 2026 blasts and the growing mine risk along the Bandarban frontier.",
+   "date": "2026-12-06",
+   "border": "myanmar",
+   "link": "article.html?id=landmines-naikhongchhari"
+  },
+  {
+   "title": "Why border death figures differ: a guide to the numbers",
+   "summary": "ASK, Odhikar, BGB, BSF and the media count different things. Here is how to compare them without misleading readers.",
+   "date": "2026-12-05",
+   "border": "india",
+   "link": "article.html?id=how-to-read-border-death-numbers"
+  }
+ ]
+}
