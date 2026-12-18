@@ -1,14 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Simanto Bangladesh</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Border Watch BD – Bangladesh Border News</title>
+<meta name="description" content="News, videos and the app for Bangladesh–India and Myanmar–Bangladesh borders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Simanto Bangladesh</h1>
-  <p>Welcome.</p>
-  <a href="privacy-policy.html">Privacy Policy</a>
+<header class="top">
+  <a class="brand" href="#top"><span class="stencil">BP</span> Border Watch BD</a>
+  <nav>
+    <a href="#news">News</a>
+    <a href="#videos">Videos</a>
+    <a href="#app">App</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="kicker">Bangladesh–India · Myanmar–Bangladesh</p>
+    <h1>News from the border, pillar by pillar.</h1>
+    <p class="lead">Latest reports, videos and our Android app, all in one place.</p>
+    <a class="btn" id="heroApk" href="#app">Get the app</a>
+  </section>
+
+  <section id="news">
+    <div class="sec-head">
+      <h2>Border news</h2>
+      <div class="filters" role="group" aria-label="Filter news">
+        <button class="chip active" data-f="all">All</button>
+        <button class="chip" data-f="india">Bangladesh–India</button>
+        <button class="chip" data-f="myanmar">Myanmar–Bangladesh</button>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="Search news" aria-label="Search news">
+    <div id="newsList" class="news-grid"></div>
+    <p id="empty" class="empty" hidden>No news found. Try another search or filter.</p>
+  </section>
+
+  <section id="videos">
+    <h2>Videos</h2>
+    <div id="videoList" class="video-grid"></div>
+  </section>
+
+  <section id="app" class="app">
+    <div>
+      <h2 id="apkName">Android app</h2>
+      <p id="apkDesc"></p>
+      <p class="meta" id="apkMeta"></p>
+    </div>
+    <a class="btn" id="apkBtn" href="#" download>Download APK</a>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="yr"></span> Border Watch BD. Install APKs only from this site.</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
