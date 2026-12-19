@@ -53,3 +53,7 @@ footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.9rem}
 .article th,.article td{border:1px solid var(--line);padding:.4rem .9rem;text-align:left}
 .article th{background:var(--ink);color:#fff}
 .article .src{font-size:.92rem;color:var(--muted);word-break:break-word}
+.top nav{align-items:center}
+.top .lang{color:#fff;border-color:#fff;padding:.15rem .8rem}
+.top .lang:hover{background:#fff;color:var(--ink)}
+.notice{background:#fff7dc;border-left:4px solid var(--amber);padding:.6rem .9rem}
