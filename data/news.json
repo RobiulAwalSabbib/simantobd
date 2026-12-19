@@ -2,10 +2,10 @@
  "apk": {
   "name": "Simanto Bangladesh (Android)",
   "description": "Report and view border information from your phone.",
-  "version": "1.0.0",
-  "size": "80 MB",
+  "version": "1.0.0-beta",
+  "size": "355 MB",
   "android": "6.0+",
-  "file": "https://github.com/RobiulAwalSabbib/simantobd-apk/releases/latest/download/simanto-bangladesh.apk",
+  "file": "https://github.com/RobiulAwalSabbib/simantobd-apk/releases/download/v1.0.0-beta/simanto-bangladesh.apk",
   "description_bn": "আপনার ফোন থেকে সীমান্তের তথ্য জানান ও দেখুন।"
  },
  "videos": [
