@@ -14,36 +14,37 @@
 <header class="top">
   <a class="brand" href="#top"><span class="stencil">BP</span> Border Watch BD</a>
   <nav>
-    <a href="#news">News</a>
-    <a href="#videos">Videos</a>
-    <a href="#app">App</a>
+    <a href="#news" data-i18n="nav_news">News</a>
+    <a href="#videos" data-i18n="nav_videos">Videos</a>
+    <a href="#app" data-i18n="nav_app">App</a>
+    <button id="langBtn" class="chip lang" type="button" aria-label="Language / ভাষা">বাংলা</button>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero">
-    <p class="kicker">Bangladesh–India · Myanmar–Bangladesh</p>
-    <h1>News from the border, pillar by pillar.</h1>
-    <p class="lead">Latest reports, videos and our Android app, all in one place.</p>
-    <a class="btn" id="heroApk" href="#app">Get the app</a>
+    <p class="kicker" data-i18n="kicker">Bangladesh–India · Myanmar–Bangladesh</p>
+    <h1 data-i18n="h1">News from the border, pillar by pillar.</h1>
+    <p class="lead" data-i18n="lead">Latest reports, videos and our Android app, all in one place.</p>
+    <a class="btn" id="heroApk" data-i18n="getapp" href="#app">Get the app</a>
   </section>
 
   <section id="news">
     <div class="sec-head">
-      <h2>Border news</h2>
+      <h2 data-i18n="news_h">Border news</h2>
       <div class="filters" role="group" aria-label="Filter news">
-        <button class="chip active" data-f="all">All</button>
-        <button class="chip" data-f="india">Bangladesh–India</button>
-        <button class="chip" data-f="myanmar">Myanmar–Bangladesh</button>
+        <button class="chip active" data-f="all" data-i18n="f_all">All</button>
+        <button class="chip" data-f="india" data-i18n="f_india">Bangladesh–India</button>
+        <button class="chip" data-f="myanmar" data-i18n="f_myanmar">Myanmar–Bangladesh</button>
       </div>
     </div>
     <input id="q" type="search" placeholder="Search news" aria-label="Search news">
     <div id="newsList" class="news-grid"></div>
-    <p id="empty" class="empty" hidden>No news found. Try another search or filter.</p>
+    <p id="empty" class="empty" data-i18n="empty" hidden>No news found. Try another search or filter.</p>
   </section>
 
   <section id="videos">
-    <h2>Videos</h2>
+    <h2 data-i18n="videos_h">Videos</h2>
     <div id="videoList" class="video-grid"></div>
   </section>
 
@@ -53,13 +54,14 @@
       <p id="apkDesc"></p>
       <p class="meta" id="apkMeta"></p>
     </div>
-    <a class="btn" id="apkBtn" href="#" download>Download APK</a>
+    <a class="btn" id="apkBtn" href="#" data-i18n="apk_btn" download>Download APK</a>
   </section>
 </main>
 
 <footer>
-  <p>© <span id="yr"></span> Border Watch BD. Install APKs only from this site.</p>
+  <p>© <span id="yr"></span> <span data-i18n="footer">Border Watch BD. Install APKs only from this site.</span></p>
 </footer>
+<script src="i18n.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
