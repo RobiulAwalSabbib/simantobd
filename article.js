@@ -6,7 +6,7 @@
     var a = data; box.textContent = "";
     if (!a) { box.appendChild(el("p", "", T("notfound"))); return; }
     var title = L(a, "title"), body = (LANG === "bn" && a.body_bn) || a.body;
-    document.title = title + " – Border Watch BD";
+    document.title = title + " – Simanto Bangladesh";
     box.appendChild(el("span", "tag", T("f_" + a.border)));
     box.appendChild(el("h1", "", title));
     box.appendChild(el("p", "tag", a.date));
