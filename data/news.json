@@ -5,16 +5,19 @@
   "version": "1.0.0",
   "size": "25 MB",
   "android": "6.0+",
-  "file": "downloads/app.apk"
+  "file": "downloads/app.apk",
+  "description_bn": "আপনার ফোন থেকে সীমান্তের তথ্য জানান ও দেখুন।"
  },
  "videos": [
   {
    "title": "Sample video 1 (replace the YouTube ID)",
-   "youtube": "YOUTUBE_VIDEO_ID"
+   "youtube": "YOUTUBE_VIDEO_ID",
+   "title_bn": "নমুনা ভিডিও ১ (YouTube ID বদলান)"
   },
   {
    "title": "Sample uploaded video (put file in downloads/)",
-   "file": "downloads/video1.mp4"
+   "file": "downloads/video1.mp4",
+   "title_bn": "নমুনা ভিডিও (downloads/ ফোল্ডারে ফাইল রাখুন)"
   }
  ],
  "news": [
@@ -23,56 +26,72 @@
    "summary": "Ain o Salish Kendra's annual count shows deaths from firing and alleged torture rising since 2021, despite repeated zero-death pledges.",
    "date": "2026-12-08",
    "border": "india",
-   "link": "article.html?id=bd-india-border-killings-2025"
+   "link": "article.html?id=bd-india-border-killings-2025",
+   "title_bn": "বাংলাদেশ–ভারত সীমান্ত: ২০২৫ সালে বিএসএফের হাতে ৩৪ জন নিহত, পাঁচ বছরে সর্বোচ্চ",
+   "summary_bn": "আইন ও সালিশ কেন্দ্রের বার্ষিক হিসাবে দেখা যায়, বারবার শূন্য মৃত্যুর প্রতিশ্রুতি সত্ত্বেও ২০২১ সালের পর গুলি ও কথিত নির্যাতনে মৃত্যু বেড়েছে।"
   },
   {
    "title": "2026 on the Bangladesh–India border: a log of reported shootings",
    "summary": "From Lalmonirhat to Brahmanbaria and Thakurgaon, a dated list of incidents reported by BGB and the press, with BSF's position where available.",
    "date": "2026-12-07",
    "border": "india",
-   "link": "article.html?id=bd-india-2026-incident-log"
+   "link": "article.html?id=bd-india-2026-incident-log",
+   "title_bn": "২০২৬ সালে বাংলাদেশ–ভারত সীমান্ত: রিপোর্ট হওয়া গুলির ঘটনার তালিকা",
+   "summary_bn": "লালমনিরহাট, ব্রাহ্মণবাড়িয়া ও ঠাকুরগাঁওসহ বিজিবি ও গণমাধ্যমে আসা ঘটনার তারিখভিত্তিক তালিকা, সঙ্গে বিএসএফের বক্তব্য যেখানে পাওয়া গেছে।"
   },
   {
    "title": "What India's BSF says: self-defence, smugglers and non-lethal weapons",
    "summary": "The Indian side's argument, including claims of attacks on its personnel, and why Bangladeshi officials and rights groups reject it.",
    "date": "2026-12-06",
    "border": "india",
-   "link": "article.html?id=bsf-position-self-defence"
+   "link": "article.html?id=bsf-position-self-defence",
+   "title_bn": "বিএসএফ কী বলছে: আত্মরক্ষা, চোরাকারবারি ও অ-প্রাণঘাতী অস্ত্র",
+   "summary_bn": "ভারতীয় পক্ষের যুক্তি, তাদের সদস্যদের ওপর হামলার দাবিসহ, এবং বাংলাদেশি কর্মকর্তা ও মানবাধিকার সংগঠন কেন তা মানে না।"
   },
   {
    "title": "Felani Khatun and the long wait for accountability",
    "summary": "From Human Rights Watch's 2010 'Trigger Happy' report to the acquittals in the Felani case, how impunity became the central complaint.",
    "date": "2026-12-05",
    "border": "india",
-   "link": "article.html?id=felani-and-impunity"
+   "link": "article.html?id=felani-and-impunity",
+   "title_bn": "ফেলানী খাতুন ও জবাবদিহির দীর্ঘ অপেক্ষা",
+   "summary_bn": "২০১০ সালের হিউম্যান রাইটস ওয়াচের 'ট্রিগার হ্যাপি' প্রতিবেদন থেকে ফেলানী মামলার খালাস পর্যন্ত: দায়মুক্তি কীভাবে কেন্দ্রীয় অভিযোগ হয়ে উঠল।"
   },
   {
    "title": "Myanmar–Bangladesh border: from junta shelling to Arakan Army control",
    "summary": "How the 271 km frontier changed after December 2024, and the civilian casualties recorded since fighting reached Bandarban and Teknaf.",
    "date": "2026-12-08",
    "border": "myanmar",
-   "link": "article.html?id=myanmar-border-after-arakan-army"
+   "link": "article.html?id=myanmar-border-after-arakan-army",
+   "title_bn": "মিয়ানমার–বাংলাদেশ সীমান্ত: সামরিক জান্তার গোলাবর্ষণ থেকে আরাকান আর্মির নিয়ন্ত্রণ",
+   "summary_bn": "২৭১ কিলোমিটার সীমান্ত ২০২৪ সালের ডিসেম্বরের পর কীভাবে বদলেছে এবং বান্দরবান ও টেকনাফে লড়াই পৌঁছানোর পর নথিভুক্ত বেসামরিক হতাহত।"
   },
   {
    "title": "Naf River: hundreds of fishermen abducted since the Arakan Army took the bank",
    "summary": "Official and press figures on abductions, returns and the families waiting on Shah Porir Dwip and Teknaf.",
    "date": "2026-12-07",
    "border": "myanmar",
-   "link": "article.html?id=naf-river-fishermen-abductions"
+   "link": "article.html?id=naf-river-fishermen-abductions",
+   "title_bn": "নাফ নদী: আরাকান আর্মি তীর দখলের পর শত শত জেলে অপহৃত",
+   "summary_bn": "অপহরণ, ফেরত আসা ও শাহপরীর দ্বীপ-টেকনাফে অপেক্ষারত পরিবারগুলো নিয়ে সরকারি ও গণমাধ্যমের তথ্য।"
   },
   {
    "title": "Landmines on the zero line: three killed at Naikhongchhari",
    "summary": "What is known about the 24 May 2026 blasts and the growing mine risk along the Bandarban frontier.",
    "date": "2026-12-06",
    "border": "myanmar",
-   "link": "article.html?id=landmines-naikhongchhari"
+   "link": "article.html?id=landmines-naikhongchhari",
+   "title_bn": "শূন্যরেখায় স্থলমাইন: নাইক্ষ্যংছড়িতে তিনজন নিহত",
+   "summary_bn": "২০২৬ সালের ২৪ মে বিস্ফোরণ সম্পর্কে যা জানা গেছে এবং বান্দরবান সীমান্তে বাড়তে থাকা মাইন ঝুঁকি।"
   },
   {
    "title": "Why border death figures differ: a guide to the numbers",
    "summary": "ASK, Odhikar, BGB, BSF and the media count different things. Here is how to compare them without misleading readers.",
    "date": "2026-12-05",
    "border": "india",
-   "link": "article.html?id=how-to-read-border-death-numbers"
+   "link": "article.html?id=how-to-read-border-death-numbers",
+   "title_bn": "সীমান্তে মৃত্যুর সংখ্যা কেন ভিন্ন: তথ্য পড়ার নির্দেশিকা",
+   "summary_bn": "আসক, অধিকার, বিজিবি, বিএসএফ ও গণমাধ্যম ভিন্ন ভিন্ন জিনিস গণনা করে। বিভ্রান্তি এড়িয়ে কীভাবে তুলনা করবেন।"
   }
  ]
 }
